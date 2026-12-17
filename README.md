@@ -114,4 +114,4 @@ This is an unofficial fan project and is not affiliated with xQc, NoPixel, Twitc
 
 谢谢大家 OVO 我是 retard T_T
 
-这是大二学生的作品，很垃圾的，谢谢。
+This is a sophomore student project. It is honestly pretty rough, and I am still learning. Thank you for reading.
