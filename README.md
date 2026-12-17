@@ -112,4 +112,4 @@ This is an unofficial fan project and is not affiliated with xQc, NoPixel, Twitc
 
 ---
 
-谢谢大家 OVO
+谢谢大家 OVO 我是 retard T_T
