@@ -1,0 +1,20 @@
+{
+  "streams": 18,
+  "variants": {
+    "both_as_character": {
+      "spearman_rank_correlation": 0.9979,
+      "max_rank_shift": 1,
+      "max_abs_ibi_difference": 0.0189
+    },
+    "both_as_streamer": {
+      "spearman_rank_correlation": 0.9979,
+      "max_rank_shift": 1,
+      "max_abs_ibi_difference": 0.0185
+    },
+    "core_names_only": {
+      "spearman_rank_correlation": 0.7358,
+      "max_rank_shift": 6,
+      "max_abs_ibi_difference": 0.5437
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "source": "TwitchDownloader chat export",
+    "description": "Anonymized examples from a median-density window.",
+    "usernames_included": false
+  },
+  "messages": [
+    {
+      "created_at": "2026-09-08T18:08:36.872000+00:00",
+      "text": "JP is back OOOO",
+      "name_type": "character"
+    },
+    {
+      "created_at": "2026-09-08T18:11:10.881000+00:00",
+      "text": "jean paul is so rude",
+      "name_type": "character"
+    },
+    {
+      "created_at": "2026-09-08T18:12:27.278000+00:00",
+      "text": "is this jean paul?",
+      "name_type": "character"
+    },
+    {
+      "created_at": "2026-09-08T18:05:10.007000+00:00",
+      "text": "XQC SLAM",
+      "name_type": "streamer"
+    },
+    {
+      "created_at": "2026-09-08T18:07:21.110000+00:00",
+      "text": "bag xqc",
+      "name_type": "streamer"
+    },
+    {
+      "created_at": "2026-09-08T18:07:24.053000+00:00",
+      "text": "you  need a bag xqc",
+      "name_type": "streamer"
+    },
+    {
+      "created_at": "2026-09-08T18:09:44.164000+00:00",
+      "text": "come on jp 😅😅 xqc",
+      "name_type": "both"
+    },
+    {
+      "created_at": "2026-09-08T18:22:14.563000+00:00",
+      "text": "jp speedeunniing 😅😅😅 xqc",
+      "name_type": "both"
+    },
+    {
+      "created_at": "2026-09-08T18:27:41.026000+00:00",
+      "text": "xQc is still grinding the burger joint shift as Jean Paul. Diet water hacks, vaping customers, curly fry debates, and a new hire who immediately started freeloading jobs for his friends.",
+      "name_type": "both"
+    },
+    {
+      "created_at": "2026-09-08T18:05:00.237000+00:00",
+      "text": "Cheese",
+      "name_type": "neither"
+    },
+    {
+      "created_at": "2026-09-08T18:05:00.238000+00:00",
+      "text": "hold shift click or something",
+      "name_type": "neither"
+    },
+    {
+      "created_at": "2026-09-08T18:05:00.435000+00:00",
+      "text": "right click?",
+      "name_type": "neither"
+    }
+  ]
+}

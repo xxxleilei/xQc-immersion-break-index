@@ -1,0 +1,11 @@
+01_data/raw/
+01_data/interim/
+01_data/raw/**/*.json
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+work/
+outputs/
+01_data/validation/*.xlsx

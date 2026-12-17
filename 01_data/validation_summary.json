@@ -1,0 +1,21 @@
+{
+  "development": {
+    "messages": 200,
+    "weighted_precision": 0.8143535292538915,
+    "weighted_recall": 0.8140189971579713,
+    "weighted_f1": 0.8141862288428722
+  },
+  "holdout": {
+    "messages": 100,
+    "unweighted_precision": 0.9818181818181818,
+    "unweighted_recall": 0.9642857142857143,
+    "unweighted_f1": 0.972972972972973,
+    "weighted_precision": 0.9996689497716895,
+    "weighted_recall": 0.7485489923439221,
+    "weighted_f1": 0.8560731096530745
+  },
+  "residual_errors": [
+    "Playful name variants such as PAPERLESS PAUL and Jean da Paul remain false negatives.",
+    "Third-party bot messages can still mention names and remain a separate automated-message risk."
+  ]
+}

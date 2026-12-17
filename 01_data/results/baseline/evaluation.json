@@ -1,0 +1,82 @@
+{
+  "completed": 200,
+  "total": 200,
+  "label_counts": {
+    "character": 58,
+    "streamer": 40,
+    "both": 26,
+    "ambiguous": 29,
+    "unrelated": 37,
+    "system": 10
+  },
+  "confidence_counts": {
+    "High": 171,
+    "Medium": 29,
+    "Low": 0,
+    "Blank": 0
+  },
+  "candidate_population": {
+    "messages": 754367,
+    "character": 4057,
+    "streamer": 5825,
+    "both": 54,
+    "hard_neither": 16638,
+    "candidate_messages": 26574
+  },
+  "non_ambiguous_sample_outcomes": {
+    "TP": 123,
+    "FP": 19,
+    "FN": 1,
+    "TN": 28
+  },
+  "sample_precision": 0.8661971830985915,
+  "sample_recall": 0.9919354838709677,
+  "sample_f1": 0.924812030075188,
+  "stratum_population": {
+    "character": 4057,
+    "streamer": 5825,
+    "both": 54,
+    "hard_neither": 16638
+  },
+  "stratum_non_ambiguous_sample_counts": {
+    "character": 57,
+    "streamer": 60,
+    "both": 25,
+    "hard_neither": 9
+  },
+  "weighted_candidate_outcomes": {
+    "TP": 8091.416666666655,
+    "FP": 1844.5833333333328,
+    "FN": 1848.6666666666667,
+    "TN": 14789.333333333332
+  },
+  "weighted_precision": 0.8143535292538915,
+  "weighted_recall": 0.8140189971579713,
+  "weighted_f1": 0.8141862288428722,
+  "predicted_class_audit": {
+    "character": {
+      "sampled": 60,
+      "exact": 57,
+      "ambiguous": 3
+    },
+    "streamer": {
+      "sampled": 60,
+      "exact": 40,
+      "ambiguous": 0
+    },
+    "both": {
+      "sampled": 25,
+      "exact": 25,
+      "ambiguous": 0
+    }
+  },
+  "hard_stratum_label_counts": {
+    "character": 1,
+    "streamer": 0,
+    "both": 0,
+    "ambiguous": 26,
+    "unrelated": 0,
+    "system": 8
+  },
+  "disagreement_count": 20
+}
