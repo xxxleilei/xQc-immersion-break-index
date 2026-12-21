@@ -2,6 +2,8 @@
 
 ### xQc Immersion Break Index · NoPixel audience study
 
+[![Open the Live Dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://remember-xqc.streamlit.app/)
+
 > A serious study of a very unserious identity problem.
 > Made by a fan, for the people who type **JP IS BACK** before the stream has even finished settling. **xqcLLLLL**
 
